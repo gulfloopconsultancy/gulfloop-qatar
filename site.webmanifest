@@ -1,0 +1,17 @@
+{
+  "name": "Gulfloop — Company Formation & PRO Services in Qatar",
+  "short_name": "Gulfloop",
+  "description": "Company formation, PRO services, commercial licensing and business setup in Qatar.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1e3a8a",
+  "theme_color": "#1e40af",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
