@@ -59,4 +59,4 @@ or simply open `index.html` in a browser.
 
 ---
 
-© 2025 Gulfloop
+© 2027 Gulfloop
